@@ -1,4 +1,7 @@
 class HocSinh:
+
+    ten_lop_hoc = "Python 3/2026"
+
     def __init__(self, id: str, ho_ten: str, diem:float):
         self.id = id
 
@@ -28,6 +31,13 @@ class HocSinh:
     
     def display_info(self):
         print(f"Hoc sinh {self.__ho_ten} co diem {self.diem} va xep loai {self.xep_loai}")
+
+    def display_lophoc(self):
+        print(HocSinh.ten_lop_hoc)
+
+    @classmethod
+    def change_lophoc(cls, lop_hoc_moi: str):
+        cls.ten_lop_hoc = lop_hoc_moi
 
 hoc_sinh_1 = HocSinh(id = "SV001",ho_ten= "Nguyen Van A",diem= 8)
 hoc_sinh_1.xep_loai_hoc_sinh()
