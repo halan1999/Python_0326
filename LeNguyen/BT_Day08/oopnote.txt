@@ -1,0 +1,24 @@
+Class Oto:
+
+Attribute
+4 banh
+nhien lieu chay
+
+
+Method: 
+chay
+chieu den
+phanh
+
+====
+Object Vinfast
+
+4 banh
+Dien
+
+
+Method:
+Chay: 60km/h
+Chieu den: 100m
+Phanh: ngon 
+

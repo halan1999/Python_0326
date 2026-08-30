@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "expected_result": "Pass"
+  },
+  {
+    "username": "username",
+    "password": "user123",
+    "expected_result": "Failed"
+  },
+  {
+    "username": "admin",
+    "password": "wrongpass",
+    "expected_result": "Wrong password"
+  }
+]
